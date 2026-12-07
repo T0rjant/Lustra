@@ -1,0 +1,16 @@
+# Compilation
+App/.build/
+.build/
+.build-stage/
+.swiftpm/
+dist/
+*.iconset/
+
+# Xcode
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+DerivedData/
+
+# macOS
+.DS_Store
+._*

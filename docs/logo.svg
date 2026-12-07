@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Lustra</title>
+  <defs>
+    <linearGradient id="lagoon" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#21C7C2"/><stop offset="0.5" stop-color="#4066ED"/><stop offset="1" stop-color="#6B40D9"/>
+    </linearGradient>
+  </defs>
+  <rect x="100" y="100" width="824" height="824" rx="185" fill="url(#lagoon)"/>
+  <path d="M467.2,321.5 Q503.0,509.8 691.3,545.6 Q503.0,581.5 467.2,769.7 Q431.3,581.5 243.0,545.6 Q431.3,509.8 467.2,321.5 Z M668.9,259.9 Q684.1,339.9 764.1,355.1 Q684.1,370.4 668.9,450.4 Q653.6,370.4 573.6,355.1 Q653.6,339.9 668.9,259.9 Z" fill="#FFFFFF"/>
+</svg>

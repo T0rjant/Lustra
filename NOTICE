@@ -1,0 +1,29 @@
+Lustra
+Créé par T0rjant (https://github.com/T0rjant).
+Copyright (C) 2026 T0rjant
+
+Ce programme est un logiciel libre : vous pouvez le redistribuer et/ou le modifier
+selon les termes de la GNU General Public License telle que publiée par la
+Free Software Foundation, version 3 de la licence. Voir le fichier LICENSE.
+
+Ce programme est distribué dans l'espoir qu'il sera utile, mais SANS AUCUNE
+GARANTIE, sans même la garantie implicite de QUALITÉ MARCHANDE ou d'ADÉQUATION
+À UN USAGE PARTICULIER.
+
+Éléments graphiques
+  L'icône, le logo (docs/logo.svg) et la bannière (docs/banner.svg) ont été créés par
+  T0rjant pour Lustra et sont distribués sous la même licence (GPL-3.0). Les icônes de l'interface
+  proviennent des SF Symbols d'Apple, utilisés via les API système de macOS, comme
+  le permet la licence d'Apple. Ils ne sont pas utilisés dans l'icône ni dans le logo.
+
+Dépendances
+  Aucune. Lustra n'utilise que les frameworks fournis avec macOS.
+
+Inspiration
+  Les catégories de nettoyage s'inspirent du projet open source Mole
+  (https://github.com/tw93/Mole). Aucun code de Mole n'est inclus dans Lustra.
+
+Marques
+  Mac, macOS, App Store, Safari, FileVault, Gatekeeper et XProtect sont des marques
+  d'Apple Inc. CleanMyMac est une marque de MacPaw. Lustra n'est affilié à aucune
+  de ces sociétés.

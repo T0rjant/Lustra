@@ -1,0 +1,8 @@
+#!/bin/bash
+# Retire la quarantaine, rafraichit Launch Services et supprime l'ancienne commande Terminal de la version 1.0.
+/usr/bin/xattr -dr com.apple.quarantine /Applications/Lustra.app 2>/dev/null || true
+/System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Support/lsregister -f /Applications/Lustra.app 2>/dev/null || true
+if [[ -f /usr/local/bin/lustra ]] && /usr/bin/grep -q "Lustra.app/Contents/Resources/engine" /usr/local/bin/lustra; then
+    rm -f /usr/local/bin/lustra
+fi
+exit 0
