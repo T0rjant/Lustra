@@ -45,7 +45,12 @@ cp -R "$APP" "$STAGE/root/Applications/"
 
 xattr -cr "$STAGE/root"
 pkgbuild --analyze --root "$STAGE/root" "$STAGE/components.plist" > /dev/null
-/usr/libexec/PlistBuddy -c "Add :0:BundleIsRelocatable bool false" "$STAGE/components.plist"
+# Selon la version de macOS, pkgbuild --analyze ecrit deja la cle ou non: on la modifie, sinon on l'ajoute.
+if /usr/libexec/PlistBuddy -c "Print :0:BundleIsRelocatable" "$STAGE/components.plist" > /dev/null 2>&1; then
+    /usr/libexec/PlistBuddy -c "Set :0:BundleIsRelocatable false" "$STAGE/components.plist"
+else
+    /usr/libexec/PlistBuddy -c "Add :0:BundleIsRelocatable bool false" "$STAGE/components.plist"
+fi
 
 COPYFILE_DISABLE=1 pkgbuild --root "$STAGE/root" \
     --component-plist "$STAGE/components.plist" \
